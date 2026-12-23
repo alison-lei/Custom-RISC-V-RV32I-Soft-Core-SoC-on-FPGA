@@ -1,6 +1,6 @@
 # Custom RISC-V RV32I Soft-Core SoC on FPGA
 
-This project features a custom RISC-V (RV32I) soft-core processor and system-on-chip, written from scratch in SystemVerilog and running on a Terasic DE2-115 (Intel/Altera Cyclone IV E). The SoC combines a hand-built CPU core with memory-mapped peripherals and a real-time graphics pipeline that drives a 240×320 ILI9341 SPI display from a double-buffered framebuffer.
+This project features a custom RISC-V (RV32I) soft-core processor and system-on-chip, written from scratch in SystemVerilog and running on a Terasic DE2-115 (Altera Cyclone IV E). The SoC combines a hand-built CPU core with memory-mapped peripherals and a real-time graphics pipeline that drives a 240×320 ILI9341 SPI display from a double-buffered framebuffer.
 
 The end goal is a little desk companion that plays cute, looping pixel animations — a whole computer built from the instruction set up to the pixels, made just to make doing homework more whimsical!
 
